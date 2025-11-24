@@ -1,16 +1,32 @@
-## Hi there 👋
+# Davide Meucci
 
-<!--
-**immeucci/immeucci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there!
+I'm Davide, a CS student at I.T.T.S. "Fedi-Fermi" institute (Pistoia).
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+"Find what you love, and let it kill you."
+
+# Tech stack
+
+<div align="center">
+
+  ### Languages and Tools
+
+  c  -  c++  -  Assembly  
+  ✔️ Java  -  c#  -  dart  
+  ✔️ HTML/CSS  -  javascript  
+  ⚙️ PHP  -  SQL  -  Flutter   
+
+  ✔️ git
+
+</div>
+
+  ## Legend
+
+  ✔️ - Well known  
+  ⚙️ - Currently working on
+
+# Contact me
+
+If you want to contact me you can send an email at:  
+- davidemeucci2007@gmail.com
